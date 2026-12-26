@@ -1,0 +1,25 @@
+{
+  "domain": "sia",
+  "name": "SIA Alarm Systems",
+  "categories": [
+    "security_safety.alarm_systems"
+  ],
+  "codeowners": [
+    "@schmupu"
+  ],
+  "config_flow": true,
+  "connectivity": [
+    "network"
+  ],
+  "documentation": "https://github.com/schmupu/ha-sia",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/schmupu/ha-sia/issues",
+  "loggers": [
+    "pysiaalarm"
+  ],
+  "requirements": [
+    "pysiaalarm@git+https://github.com/schmupu/pysiaalarm@8ac463334699cc931a532b67416ef5834c2b30a8"
+  ],
+  "version": "0.1.0"
+}

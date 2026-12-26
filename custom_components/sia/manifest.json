@@ -21,5 +21,5 @@
   "requirements": [
     "pysiaalarm@git+https://github.com/schmupu/pysiaalarm@8ac463334699cc931a532b67416ef5834c2b30a8"
   ],
-  "version": "0.1.0"
+  "version": "0.1.1"
 }

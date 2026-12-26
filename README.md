@@ -1,8 +1,8 @@
 # SIA Alarm Systems for Home Assistant, with Lupusec support
 
 Temporary copy of the [SIA integration](https://www.home-assistant.io/integrations/sia)
-of Home Assistant 2026.12.3. It is only needed until Home Assistant ships a
-pysiaalarm version that supports Lupusec alarm panels.
+of Home Assistant 2026.12.3. It is only needed until Home Assistant supports
+Lupusec alarm panels.
 
 This is not an official Home Assistant or Lupusec project.
 
@@ -19,7 +19,10 @@ characters. pysiaalarm 3.2.2 rejects these messages. The fix is proposed in
   fields that a custom integration needs
 - `translations/en.json`: generated from `strings.json`
 
-The Python code is unchanged.
+- `binary_sensor.py`: the code `WR` (water restoral) also resets the moisture
+  sensor. Lupusec panels send `WR`, Home Assistant only handles `WH`.
+
+Everything else is unchanged.
 
 ## Installation
 
@@ -56,7 +59,7 @@ sends. Messages for other zones are not shown.
 
 ## Removal
 
-When Home Assistant includes the fix, remove this repository in HACS and restart
+When Home Assistant includes both fixes (binary CRC and `WR`), remove this repository in HACS and restart
 Home Assistant. The SIA entry is kept and uses the built-in integration again.
 
 ## License

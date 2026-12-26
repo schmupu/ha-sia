@@ -70,6 +70,7 @@ ENTITY_DESCRIPTION_MOISTURE = SIABinarySensorEntityDescription(
     code_consequences={
         "WA": True,
         "WH": False,
+        "WR": False,
     },
     entity_registry_enabled_default=False,
 )
